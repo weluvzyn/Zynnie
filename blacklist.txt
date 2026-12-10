@@ -1,9 +1,1 @@
-# Zynnie feedback blacklist - PERMANENT
-# One Roblox UserId per line (digits only - usernames can change, UserIds can't).
-# Lines starting with # are comments. Blank lines are ignored.
-# To permanently block a spammer, copy their UserId from the feedback
-# message in Discord (every feedback message includes the sender's UserId)
-# and add it here. The hub re-fetches this file every 2 minutes, so a new
-# entry takes effect within ~2 minutes (or on the next load).
-# To unblock someone, just remove their UserId from this file.
-# No entries yet - nobody is blocked.
+# Perm Blacklisted Users
