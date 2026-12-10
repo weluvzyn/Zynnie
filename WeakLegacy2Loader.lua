@@ -1,4 +1,2 @@
--- Weak Legacy 2 - standalone loader. Paste this ONCE, it always
--- grabs the latest WL2 script from GitHub. No new loadstring ever.
--- Loads from the weluvzyn/Zynnie GitHub repo.
+-- Weak Legacy 2 Script
 loadstring(game:HttpGet("https://raw.githubusercontent.com/weluvzyn/Zynnie/main/WeakLegacy2.lua"))()
