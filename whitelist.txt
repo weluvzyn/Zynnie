@@ -1,0 +1,7 @@
+# Zynnie whitelist - one Roblox UserId per line (digits only - usernames can
+# change, UserIds can't). Whitelisted players skip the key screen in the
+# hub and the public WL2 script. Lines starting with # are comments,
+# blank lines are ignored. To add someone, put their UserId on its own
+# line. To remove them, delete the line. The blacklist still wins - a
+# player who is both whitelisted and blacklisted is blocked.
+1409003175
