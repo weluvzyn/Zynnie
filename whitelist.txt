@@ -1,2 +1,1 @@
-# Zynnie whitelist
-1409003175
+# whitelist removed - no keys anymore, this file does nothing
