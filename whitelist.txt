@@ -1,1 +1,0 @@
-# whitelist removed - no keys anymore, this file does nothing
